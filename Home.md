@@ -1,5 +1,5 @@
 # 1. Gestión del Código 
-* Por cada requirement habra al menos una tarea
+* Por cada requirement habrá al menos una tarea
 ## Branches
 * Por cada tarea realizada se creará una branch 
 * Para nombrar una branch se seguira la siguiente estructura
